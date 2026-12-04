@@ -434,7 +434,7 @@ noBtn.addEventListener('focus', dodge);
 
 function sayYes(){
   catState = 'happy';
-  title.textContent = 'Yayyy! Eyan Juga Sayang Banget Sama Aini 🤪 ♡';
+  title.textContent = 'Yayyy! Eyan Juga Sayang Banget Sama Aini 😋 ♡';
   drawSprite(catCanvas, CAT_HAPPY);
   catCanvas.setAttribute('aria-label', 'A happy cat with a bow');
 
